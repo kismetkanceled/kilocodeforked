@@ -117,7 +117,7 @@
 		"jest-environment-jsdom": "^29.7.0",
 		"jest-simple-dot-reporter": "^1.0.5",
 		"jsdom": "^26.0.0",
-		"storybook": "^8.6.15",
+		"storybook": "^8.6.17",
 		"ts-jest": "^29.2.5",
 		"vite": "6.3.6",
 		"vitest": "^3.2.3"
